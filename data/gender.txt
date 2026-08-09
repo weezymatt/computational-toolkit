@@ -1,0 +1,7 @@
+"age"	"gender"	"weight"	"major"
+25	"m"	160	"ling"
+30	"f"	110	"comm"
+56	"m"	220	"comm"
+22	"m"	150	"ling"
+17	"f"	90	"ling"
+9	"f"	100	"ling"
